@@ -23,15 +23,15 @@ title: MaryLena Bleile, Ph.D
 <section class="content-section">
   <div class="content-inner">
 
-    <p class="body-text body-opener">
-      I'm a statistician who builds bridges between causal inference, control theory, and AI. I am the author of <em>Optimal Control Using Causal Agents</em>, forthcoming under contract with CRC Press; see the "Book" tab for more information.
+    <p class="body-text">
+      I'm a statistician who builds bridges between causal inference, control theory, and AI. I am the author of <em>Optimal Control Using Causal Agents</em>, completed and in production with CRC Press; see the "Book" tab for more information. I am currently stationed as a Research Scientist at Columbia University in New York City, on a fellowship sponsored by Empire AI.
     </p>
 
     <p class="body-text">
-      My endeavors have included serving as a biomarker study statistician at Sanofi, where I led a multidisciplinary methodological initiative for improving the efficiency of 'omics analysis. I have also had the pleasure of working in the Epi/Bio department at Memorial Sloan-Kettering Cancer Center as well as the AI and Automation lab at UT Southwestern Medical Center, where I performed my Ph.D research.
+      My previous endeavors have included serving as a biomarker study statistician at Sanofi, where I led a multidisciplinary methodological initiative for improving the efficiency of 'omics analysis. I have also had the pleasure of working in the Epi/Bio department at Memorial Sloan-Kettering Cancer Center as well as the AI and Automation lab at UT Southwestern Medical Center, where I performed my Ph.D research.
     </p>
     <p class="body-text">
-      When I'm not writing or math-ing, you can usually find me on the mat doing Brazilian Jiu Jitsu or reading non-fiction. You can also read my unprofessional math blog <a href="https://feralmathblog.substack.com/" target="_blank" rel="noopener">here</a>.
+      When I'm not working, you can usually find me at some kind of gym, either lifting or getting crushed in Brazilian Jiu Jitsu. I also enjoy sleeping, and I'd trade a year of my life for a good cappuccino.
     </p>
 
     <div class="art-divider">
