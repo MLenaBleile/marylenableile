@@ -1,6 +1,6 @@
 ---
 layout: default
-title: MaryLena Bleile, Ph.D
+title: MaryLena Bleile, PhD
 ---
 
 <section class="hero-section">
@@ -9,7 +9,7 @@ title: MaryLena Bleile, Ph.D
       <img src="{{ '/media/photo.jpg' | relative_url }}" alt="MaryLena Bleile">
     </div>
     <div class="hero-text">
-      <h1>MaryLena Bleile, Ph.D</h1>
+      <h1>MaryLena Bleile, PhD</h1>
       <p class="subtitle">Statistician</p>
       <p class="tagline">Control Theory, Causality, & Reinforcement Learning</p>
       <div class="hero-links">
@@ -28,10 +28,10 @@ title: MaryLena Bleile, Ph.D
     </p>
 
     <p class="body-text">
-      My previous endeavors have included serving as a biomarker study statistician at Sanofi, where I led a multidisciplinary methodological initiative for improving the efficiency of 'omics analysis. I have also had the pleasure of working in the Epi/Bio department at Memorial Sloan-Kettering Cancer Center as well as the AI and Automation lab at UT Southwestern Medical Center, where I performed my Ph.D research.
+      My previous endeavors have included serving as a biomarker study statistician at Sanofi, where I led a multidisciplinary methodological initiative for improving the efficiency of 'omics analysis. I have also had the pleasure of working in the Epi/Bio department at Memorial Sloan-Kettering Cancer Center as well as the AI and Automation lab at UT Southwestern Medical Center, where I performed my PhD research.
     </p>
     <p class="body-text">
-      When I'm not working, you can usually find me at some kind of gym, either lifting or getting crushed in Brazilian Jiu Jitsu. I also enjoy sleeping, and I'd trade a year of my life for a good cappuccino.
+      When I'm not working, you can usually find me at some kind of gym, either lifting or getting crushed in Brazilian Jiu Jitsu. I also enjoy sleeping and reading, and I'd trade a year of my life for a good cappuccino.
     </p>
 
     <div class="art-divider">
